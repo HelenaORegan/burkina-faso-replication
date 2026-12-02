@@ -1,0 +1,295 @@
+{
+  "note": "Coefficient on 'Full subsidy' (100% vs 10% voucher). OLS, province FE, SE clustered by health centre. 95% CI = coef +/- 1.96*SE.",
+  "full": [
+    {
+      "key": "birth",
+      "label": "Had a baby",
+      "unit": "share",
+      "A": {
+        "coef": -0.017,
+        "se": 0.012,
+        "lo": -0.04052,
+        "hi": 0.00652
+      },
+      "B": {
+        "coef": -0.016,
+        "se": 0.011,
+        "lo": -0.03756,
+        "hi": 0.00556
+      },
+      "N": 12542,
+      "control_mean": 0.623
+    },
+    {
+      "key": "preg",
+      "label": "Got pregnant",
+      "unit": "share",
+      "A": {
+        "coef": -0.019,
+        "se": 0.012,
+        "lo": -0.04252,
+        "hi": 0.00452
+      },
+      "B": {
+        "coef": -0.018,
+        "se": 0.011,
+        "lo": -0.03956,
+        "hi": 0.00356
+      },
+      "N": 12543,
+      "control_mean": 0.705
+    },
+    {
+      "key": "contra",
+      "label": "Used contraception",
+      "unit": "share",
+      "A": {
+        "coef": 0,
+        "se": 0.015,
+        "lo": -0.0294,
+        "hi": 0.0294
+      },
+      "B": {
+        "coef": 0.008,
+        "se": 0.013,
+        "lo": -0.01748,
+        "hi": 0.03348
+      },
+      "N": 12131,
+      "control_mean": 0.531
+    },
+    {
+      "key": "months",
+      "label": "Months on contraception",
+      "unit": "months",
+      "A": {
+        "coef": -0.318,
+        "se": 0.399,
+        "lo": -1.10004,
+        "hi": 0.46404
+      },
+      "B": {
+        "coef": -0.194,
+        "se": 0.36,
+        "lo": -0.8996,
+        "hi": 0.5116
+      },
+      "N": 12107,
+      "control_mean": 9.609
+    },
+    {
+      "key": "voucher",
+      "label": "Used the voucher",
+      "unit": "share",
+      "A": {
+        "coef": 0.032,
+        "se": 0.01,
+        "lo": 0.0124,
+        "hi": 0.0516
+      },
+      "B": {
+        "coef": 0.035,
+        "se": 0.009,
+        "lo": 0.01736,
+        "hi": 0.05264
+      },
+      "N": 12519,
+      "control_mean": 0.142
+    }
+  ],
+  "inperson": [
+    {
+      "key": "birth",
+      "label": "Had a baby",
+      "unit": "share",
+      "A": {
+        "coef": -0.019,
+        "se": 0.014,
+        "lo": -0.04644,
+        "hi": 0.00844
+      },
+      "B": {
+        "coef": -0.02,
+        "se": 0.012,
+        "lo": -0.04352,
+        "hi": 0.00352
+      },
+      "N": 8651,
+      "control_mean": 0.601
+    },
+    {
+      "key": "preg",
+      "label": "Got pregnant",
+      "unit": "share",
+      "A": {
+        "coef": -0.016,
+        "se": 0.014,
+        "lo": -0.04344,
+        "hi": 0.01144
+      },
+      "B": {
+        "coef": -0.018,
+        "se": 0.013,
+        "lo": -0.04348,
+        "hi": 0.00748
+      },
+      "N": 8651,
+      "control_mean": 0.682
+    },
+    {
+      "key": "contra",
+      "label": "Used contraception",
+      "unit": "share",
+      "A": {
+        "coef": 0.023,
+        "se": 0.017,
+        "lo": -0.01032,
+        "hi": 0.05632
+      },
+      "B": {
+        "coef": 0.024,
+        "se": 0.015,
+        "lo": -0.0054,
+        "hi": 0.0534
+      },
+      "N": 8633,
+      "control_mean": 0.495
+    },
+    {
+      "key": "months",
+      "label": "Months on contraception",
+      "unit": "months",
+      "A": {
+        "coef": 0.401,
+        "se": 0.408,
+        "lo": -0.39868,
+        "hi": 1.20068
+      },
+      "B": {
+        "coef": 0.389,
+        "se": 0.35,
+        "lo": -0.297,
+        "hi": 1.075
+      },
+      "N": 8619,
+      "control_mean": 8.817
+    },
+    {
+      "key": "voucher",
+      "label": "Used the voucher",
+      "unit": "share",
+      "A": {
+        "coef": 0.05,
+        "se": 0.01,
+        "lo": 0.0304,
+        "hi": 0.0696
+      },
+      "B": {
+        "coef": 0.05,
+        "se": 0.01,
+        "lo": 0.0304,
+        "hi": 0.0696
+      },
+      "N": 8646,
+      "control_mean": 0.108
+    }
+  ],
+  "paper": [
+    {
+      "key": "birth",
+      "label": "Had a baby",
+      "unit": "share",
+      "A": {
+        "coef": -0.017,
+        "se": 0.012,
+        "lo": -0.04052,
+        "hi": 0.00652
+      },
+      "B": {
+        "coef": -0.017,
+        "se": 0.011,
+        "lo": -0.03856,
+        "hi": 0.00456
+      },
+      "N": 12542,
+      "control_mean": 0.623
+    },
+    {
+      "key": "preg",
+      "label": "Got pregnant",
+      "unit": "share",
+      "A": {
+        "coef": -0.019,
+        "se": 0.012,
+        "lo": -0.04252,
+        "hi": 0.00452
+      },
+      "B": {
+        "coef": -0.018,
+        "se": 0.011,
+        "lo": -0.03956,
+        "hi": 0.00356
+      },
+      "N": 12543,
+      "control_mean": 0.705
+    },
+    {
+      "key": "contra",
+      "label": "Used contraception",
+      "unit": "share",
+      "A": {
+        "coef": 0,
+        "se": 0.015,
+        "lo": -0.0294,
+        "hi": 0.0294
+      },
+      "B": {
+        "coef": 0.008,
+        "se": 0.013,
+        "lo": -0.01748,
+        "hi": 0.03348
+      },
+      "N": 12131,
+      "control_mean": 0.531
+    },
+    {
+      "key": "months",
+      "label": "Months on contraception",
+      "unit": "months",
+      "A": {
+        "coef": -0.318,
+        "se": 0.399,
+        "lo": -1.10004,
+        "hi": 0.46404
+      },
+      "B": {
+        "coef": -0.194,
+        "se": 0.36,
+        "lo": -0.8996,
+        "hi": 0.5116
+      },
+      "N": 12107,
+      "control_mean": 9.609
+    },
+    {
+      "key": "voucher",
+      "label": "Used the voucher",
+      "unit": "share",
+      "A": {
+        "coef": 0.032,
+        "se": 0.01,
+        "lo": 0.0124,
+        "hi": 0.0516
+      },
+      "B": {
+        "coef": 0.035,
+        "se": 0.009,
+        "lo": 0.01736,
+        "hi": 0.05264
+      },
+      "N": 12519,
+      "control_mean": 0.142
+    }
+  ],
+  "replication_note": "Paper (authors' variables) Panel B col. 1 = -0.017; ours = -0.016: 6 births / 5 pregnancies are coded differently in the raw data."
+}

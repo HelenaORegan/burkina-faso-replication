@@ -1,0 +1,1308 @@
+{
+ "source_url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.TFRT.IN?format=json&per_page=20000&date=1990:2025",
+ "indicator": "SP.DYN.TFRT.IN",
+ "year": 2024,
+ "lastupdated": "2026-11-11",
+ "world": 2.188,
+ "ssa": 4.264,
+ "bfa_rank": 23,
+ "n_countries": 217,
+ "countries": {
+  "TCD": {
+   "name": "Chad",
+   "v": 6.028
+  },
+  "SOM": {
+   "name": "Somalia, Fed. Rep.",
+   "v": 6.013
+  },
+  "COD": {
+   "name": "Congo, Dem. Rep.",
+   "v": 5.981
+  },
+  "CAF": {
+   "name": "Central African Republic",
+   "v": 5.954
+  },
+  "NER": {
+   "name": "Niger",
+   "v": 5.935
+  },
+  "MLI": {
+   "name": "Mali",
+   "v": 5.51
+  },
+  "AGO": {
+   "name": "Angola",
+   "v": 5.048
+  },
+  "BDI": {
+   "name": "Burundi",
+   "v": 4.789
+  },
+  "AFG": {
+   "name": "Afghanistan",
+   "v": 4.761
+  },
+  "MOZ": {
+   "name": "Mozambique",
+   "v": 4.69
+  },
+  "MRT": {
+   "name": "Mauritania",
+   "v": 4.625
+  },
+  "TZA": {
+   "name": "Tanzania",
+   "v": 4.541
+  },
+  "YEM": {
+   "name": "Yemen, Rep.",
+   "v": 4.499
+  },
+  "BEN": {
+   "name": "Benin",
+   "v": 4.48
+  },
+  "NGA": {
+   "name": "Nigeria",
+   "v": 4.382
+  },
+  "SDN": {
+   "name": "Sudan",
+   "v": 4.264
+  },
+  "CMR": {
+   "name": "Cameroon",
+   "v": 4.261
+  },
+  "CIV": {
+   "name": "Cote d'Ivoire",
+   "v": 4.23
+  },
+  "UGA": {
+   "name": "Uganda",
+   "v": 4.165
+  },
+  "GIN": {
+   "name": "Guinea",
+   "v": 4.131
+  },
+  "TGO": {
+   "name": "Togo",
+   "v": 4.122
+  },
+  "GNQ": {
+   "name": "Equatorial Guinea",
+   "v": 4.116
+  },
+  "BFA": {
+   "name": "Burkina Faso",
+   "v": 4.11
+  },
+  "COG": {
+   "name": "Congo, Rep.",
+   "v": 4.109
+  },
+  "ZMB": {
+   "name": "Zambia",
+   "v": 4.036
+  },
+  "MDG": {
+   "name": "Madagascar",
+   "v": 3.912
+  },
+  "ETH": {
+   "name": "Ethiopia",
+   "v": 3.909
+  },
+  "GMB": {
+   "name": "Gambia, The",
+   "v": 3.907
+  },
+  "LBR": {
+   "name": "Liberia",
+   "v": 3.864
+  },
+  "COM": {
+   "name": "Comoros",
+   "v": 3.822
+  },
+  "WSM": {
+   "name": "Samoa",
+   "v": 3.801
+  },
+  "SSD": {
+   "name": "South Sudan",
+   "v": 3.785
+  },
+  "SEN": {
+   "name": "Senegal",
+   "v": 3.765
+  },
+  "GNB": {
+   "name": "Guinea-Bissau",
+   "v": 3.757
+  },
+  "SLE": {
+   "name": "Sierra Leone",
+   "v": 3.703
+  },
+  "ERI": {
+   "name": "Eritrea",
+   "v": 3.68
+  },
+  "ZWE": {
+   "name": "Zimbabwe",
+   "v": 3.674
+  },
+  "RWA": {
+   "name": "Rwanda",
+   "v": 3.645
+  },
+  "STP": {
+   "name": "Sao Tome and Principe",
+   "v": 3.596
+  },
+  "GAB": {
+   "name": "Gabon",
+   "v": 3.592
+  },
+  "MWI": {
+   "name": "Malawi",
+   "v": 3.59
+  },
+  "VUT": {
+   "name": "Vanuatu",
+   "v": 3.569
+  },
+  "PAK": {
+   "name": "Pakistan",
+   "v": 3.547
+  },
+  "SLB": {
+   "name": "Solomon Islands",
+   "v": 3.513
+  },
+  "UZB": {
+   "name": "Uzbekistan",
+   "v": 3.486
+  },
+  "GHA": {
+   "name": "Ghana",
+   "v": 3.344
+  },
+  "NRU": {
+   "name": "Naoero",
+   "v": 3.29
+  },
+  "PSE": {
+   "name": "West Bank and Gaza",
+   "v": 3.25
+  },
+  "IRQ": {
+   "name": "Iraq",
+   "v": 3.221
+  },
+  "NAM": {
+   "name": "Namibia",
+   "v": 3.211
+  },
+  "TUV": {
+   "name": "Tuvalu",
+   "v": 3.174
+  },
+  "KEN": {
+   "name": "Kenya",
+   "v": 3.167
+  },
+  "KIR": {
+   "name": "Kiribati",
+   "v": 3.124
+  },
+  "TON": {
+   "name": "Tonga",
+   "v": 3.1
+  },
+  "PNG": {
+   "name": "Papua New Guinea",
+   "v": 3.072
+  },
+  "TJK": {
+   "name": "Tajikistan",
+   "v": 3.036
+  },
+  "KAZ": {
+   "name": "Kazakhstan",
+   "v": 2.984
+  },
+  "ISR": {
+   "name": "Israel",
+   "v": 2.87
+  },
+  "MHL": {
+   "name": "Marshall Islands",
+   "v": 2.864
+  },
+  "GUM": {
+   "name": "Guam",
+   "v": 2.748
+  },
+  "FSM": {
+   "name": "Micronesia, Fed. Sts.",
+   "v": 2.743
+  },
+  "EGY": {
+   "name": "Egypt, Arab Rep.",
+   "v": 2.735
+  },
+  "DZA": {
+   "name": "Algeria",
+   "v": 2.723
+  },
+  "SWZ": {
+   "name": "Eswatini",
+   "v": 2.718
+  },
+  "BWA": {
+   "name": "Botswana",
+   "v": 2.703
+  },
+  "SYR": {
+   "name": "Syrian Arab Republic",
+   "v": 2.7
+  },
+  "MAF": {
+   "name": "St. Martin (French part)",
+   "v": 2.673
+  },
+  "LSO": {
+   "name": "Lesotho",
+   "v": 2.664
+  },
+  "TKM": {
+   "name": "Turkmenistan",
+   "v": 2.661
+  },
+  "TLS": {
+   "name": "Timor-Leste",
+   "v": 2.627
+  },
+  "HTI": {
+   "name": "Haiti",
+   "v": 2.625
+  },
+  "DJI": {
+   "name": "Djibouti",
+   "v": 2.618
+  },
+  "JOR": {
+   "name": "Jordan",
+   "v": 2.604
+  },
+  "KGZ": {
+   "name": "Kyrgyz Republic",
+   "v": 2.6
+  },
+  "KHM": {
+   "name": "Cambodia",
+   "v": 2.548
+  },
+  "BOL": {
+   "name": "Bolivia",
+   "v": 2.523
+  },
+  "OMN": {
+   "name": "Oman",
+   "v": 2.508
+  },
+  "MNG": {
+   "name": "Mongolia",
+   "v": 2.5
+  },
+  "HND": {
+   "name": "Honduras",
+   "v": 2.476
+  },
+  "PRY": {
+   "name": "Paraguay",
+   "v": 2.416
+  },
+  "LAO": {
+   "name": "Lao PDR",
+   "v": 2.397
+  },
+  "GUY": {
+   "name": "Guyana",
+   "v": 2.395
+  },
+  "MNP": {
+   "name": "Northern Mariana Islands",
+   "v": 2.324
+  },
+  "SAU": {
+   "name": "Saudi Arabia",
+   "v": 2.308
+  },
+  "LBY": {
+   "name": "Libya",
+   "v": 2.298
+  },
+  "GTM": {
+   "name": "Guatemala",
+   "v": 2.287
+  },
+  "FJI": {
+   "name": "Fiji",
+   "v": 2.27
+  },
+  "ASM": {
+   "name": "American Samoa",
+   "v": 2.267
+  },
+  "SUR": {
+   "name": "Suriname",
+   "v": 2.231
+  },
+  "LBN": {
+   "name": "Lebanon",
+   "v": 2.227
+  },
+  "DOM": {
+   "name": "Dominican Republic",
+   "v": 2.222
+  },
+  "MAR": {
+   "name": "Morocco",
+   "v": 2.208
+  },
+  "NIC": {
+   "name": "Nicaragua",
+   "v": 2.206
+  },
+  "ZAF": {
+   "name": "South Africa",
+   "v": 2.205
+  },
+  "BGD": {
+   "name": "Bangladesh",
+   "v": 2.138
+  },
+  "IDN": {
+   "name": "Indonesia",
+   "v": 2.115
+  },
+  "PAN": {
+   "name": "Panama",
+   "v": 2.106
+  },
+  "MCO": {
+   "name": "Monaco",
+   "v": 2.102
+  },
+  "MMR": {
+   "name": "Myanmar",
+   "v": 2.098
+  },
+  "VEN": {
+   "name": "Venezuela, RB",
+   "v": 2.077
+  },
+  "BLZ": {
+   "name": "Belize",
+   "v": 2.021
+  },
+  "VIR": {
+   "name": "Virgin Islands (U.S.)",
+   "v": 1.97
+  },
+  "PER": {
+   "name": "Peru",
+   "v": 1.965
+  },
+  "NCL": {
+   "name": "New Caledonia",
+   "v": 1.964
+  },
+  "IND": {
+   "name": "India",
+   "v": 1.962
+  },
+  "NPL": {
+   "name": "Nepal",
+   "v": 1.961
+  },
+  "LKA": {
+   "name": "Sri Lanka",
+   "v": 1.952
+  },
+  "FRO": {
+   "name": "Faroe Islands",
+   "v": 1.913
+  },
+  "VNM": {
+   "name": "Viet Nam",
+   "v": 1.895
+  },
+  "PHL": {
+   "name": "Philippines",
+   "v": 1.894
+  },
+  "MEX": {
+   "name": "Mexico",
+   "v": 1.892
+  },
+  "GIB": {
+   "name": "Gibraltar",
+   "v": 1.885
+  },
+  "PLW": {
+   "name": "Palau",
+   "v": 1.883
+  },
+  "SYC": {
+   "name": "Seychelles",
+   "v": 1.85
+  },
+  "TUN": {
+   "name": "Tunisia",
+   "v": 1.818
+  },
+  "ECU": {
+   "name": "Ecuador",
+   "v": 1.806
+  },
+  "BHR": {
+   "name": "Bahrain",
+   "v": 1.805
+  },
+  "GEO": {
+   "name": "Georgia",
+   "v": 1.802
+  },
+  "MNE": {
+   "name": "Montenegro",
+   "v": 1.8
+  },
+  "PRK": {
+   "name": "Korea, Dem. People's Rep.",
+   "v": 1.784
+  },
+  "SLV": {
+   "name": "El Salvador",
+   "v": 1.768
+  },
+  "VCT": {
+   "name": "St. Vincent and the Grenadines",
+   "v": 1.761
+  },
+  "BRN": {
+   "name": "Brunei Darussalam",
+   "v": 1.731
+  },
+  "MDA": {
+   "name": "Moldova",
+   "v": 1.726
+  },
+  "BGR": {
+   "name": "Bulgaria",
+   "v": 1.72
+  },
+  "QAT": {
+   "name": "Qatar",
+   "v": 1.717
+  },
+  "BRB": {
+   "name": "Barbados",
+   "v": 1.708
+  },
+  "GRL": {
+   "name": "Greenland",
+   "v": 1.706
+  },
+  "ARM": {
+   "name": "Armenia",
+   "v": 1.7
+  },
+  "IRN": {
+   "name": "Iran, Islamic Rep.",
+   "v": 1.684
+  },
+  "SRB": {
+   "name": "Serbia",
+   "v": 1.64
+  },
+  "COL": {
+   "name": "Colombia",
+   "v": 1.634
+  },
+  "USA": {
+   "name": "United States",
+   "v": 1.627
+  },
+  "BRA": {
+   "name": "Brazil",
+   "v": 1.614
+  },
+  "FRA": {
+   "name": "France",
+   "v": 1.61
+  },
+  "ABW": {
+   "name": "Aruba",
+   "v": 1.606
+  },
+  "ATG": {
+   "name": "Antigua and Barbuda",
+   "v": 1.582
+  },
+  "NZL": {
+   "name": "New Zealand",
+   "v": 1.57
+  },
+  "ISL": {
+   "name": "Iceland",
+   "v": 1.56
+  },
+  "KWT": {
+   "name": "Kuwait",
+   "v": 1.56
+  },
+  "MDV": {
+   "name": "Maldives",
+   "v": 1.56
+  },
+  "GBR": {
+   "name": "United Kingdom",
+   "v": 1.551
+  },
+  "IMN": {
+   "name": "Isle of Man",
+   "v": 1.544
+  },
+  "MYS": {
+   "name": "Malaysia",
+   "v": 1.543
+  },
+  "XKX": {
+   "name": "Kosovo",
+   "v": 1.538
+  },
+  "TTO": {
+   "name": "Trinidad and Tobago",
+   "v": 1.536
+  },
+  "KNA": {
+   "name": "St. Kitts and Nevis",
+   "v": 1.526
+  },
+  "CYM": {
+   "name": "Cayman Islands",
+   "v": 1.525
+  },
+  "SVN": {
+   "name": "Slovenia",
+   "v": 1.52
+  },
+  "CPV": {
+   "name": "Cabo Verde",
+   "v": 1.511
+  },
+  "ARG": {
+   "name": "Argentina",
+   "v": 1.504
+  },
+  "BIH": {
+   "name": "Bosnia and Herzegovina",
+   "v": 1.492
+  },
+  "PYF": {
+   "name": "French Polynesia",
+   "v": 1.491
+  },
+  "AUS": {
+   "name": "Australia",
+   "v": 1.481
+  },
+  "DMA": {
+   "name": "Dominica",
+   "v": 1.48
+  },
+  "TUR": {
+   "name": "Turkiye",
+   "v": 1.48
+  },
+  "GRD": {
+   "name": "Grenada",
+   "v": 1.472
+  },
+  "DNK": {
+   "name": "Denmark",
+   "v": 1.47
+  },
+  "IRL": {
+   "name": "Ireland",
+   "v": 1.47
+  },
+  "HRV": {
+   "name": "Croatia",
+   "v": 1.46
+  },
+  "SVK": {
+   "name": "Slovak Republic",
+   "v": 1.46
+  },
+  "TCA": {
+   "name": "Turks and Caicos Islands",
+   "v": 1.452
+  },
+  "NOR": {
+   "name": "Norway",
+   "v": 1.45
+  },
+  "BTN": {
+   "name": "Bhutan",
+   "v": 1.449
+  },
+  "CUB": {
+   "name": "Cuba",
+   "v": 1.445
+  },
+  "BEL": {
+   "name": "Belgium",
+   "v": 1.44
+  },
+  "MUS": {
+   "name": "Mauritius",
+   "v": 1.44
+  },
+  "SXM": {
+   "name": "Sint Maarten (Dutch part)",
+   "v": 1.44
+  },
+  "AZE": {
+   "name": "Azerbaijan",
+   "v": 1.43
+  },
+  "NLD": {
+   "name": "Netherlands",
+   "v": 1.43
+  },
+  "SWE": {
+   "name": "Sweden",
+   "v": 1.43
+  },
+  "RUS": {
+   "name": "Russian Federation",
+   "v": 1.418
+  },
+  "HUN": {
+   "name": "Hungary",
+   "v": 1.41
+  },
+  "PRT": {
+   "name": "Portugal",
+   "v": 1.41
+  },
+  "BMU": {
+   "name": "Bermuda",
+   "v": 1.405
+  },
+  "CUW": {
+   "name": "Curacao",
+   "v": 1.4
+  },
+  "MKD": {
+   "name": "North Macedonia",
+   "v": 1.4
+  },
+  "URY": {
+   "name": "Uruguay",
+   "v": 1.397
+  },
+  "ROU": {
+   "name": "Romania",
+   "v": 1.39
+  },
+  "LCA": {
+   "name": "St. Lucia",
+   "v": 1.385
+  },
+  "CYP": {
+   "name": "Cyprus",
+   "v": 1.38
+  },
+  "BHS": {
+   "name": "Bahamas, The",
+   "v": 1.374
+  },
+  "CHI": {
+   "name": "Channel Islands",
+   "v": 1.37
+  },
+  "LIE": {
+   "name": "Liechtenstein",
+   "v": 1.37
+  },
+  "CZE": {
+   "name": "Czechia",
+   "v": 1.36
+  },
+  "DEU": {
+   "name": "Germany",
+   "v": 1.36
+  },
+  "JAM": {
+   "name": "Jamaica",
+   "v": 1.351
+  },
+  "ALB": {
+   "name": "Albania",
+   "v": 1.341
+  },
+  "CRI": {
+   "name": "Costa Rica",
+   "v": 1.318
+  },
+  "AUT": {
+   "name": "Austria",
+   "v": 1.31
+  },
+  "CHE": {
+   "name": "Switzerland",
+   "v": 1.29
+  },
+  "CAN": {
+   "name": "Canada",
+   "v": 1.25
+  },
+  "FIN": {
+   "name": "Finland",
+   "v": 1.25
+  },
+  "LUX": {
+   "name": "Luxembourg",
+   "v": 1.25
+  },
+  "GRC": {
+   "name": "Greece",
+   "v": 1.24
+  },
+  "LVA": {
+   "name": "Latvia",
+   "v": 1.24
+  },
+  "BLR": {
+   "name": "Belarus",
+   "v": 1.217
+  },
+  "ARE": {
+   "name": "United Arab Emirates",
+   "v": 1.213
+  },
+  "THA": {
+   "name": "Thailand",
+   "v": 1.204
+  },
+  "EST": {
+   "name": "Estonia",
+   "v": 1.18
+  },
+  "ITA": {
+   "name": "Italy",
+   "v": 1.18
+  },
+  "SMR": {
+   "name": "San Marino",
+   "v": 1.158
+  },
+  "JPN": {
+   "name": "Japan",
+   "v": 1.15
+  },
+  "CHL": {
+   "name": "Chile",
+   "v": 1.14
+  },
+  "POL": {
+   "name": "Poland",
+   "v": 1.14
+  },
+  "LTU": {
+   "name": "Lithuania",
+   "v": 1.11
+  },
+  "ESP": {
+   "name": "Spain",
+   "v": 1.1
+  },
+  "AND": {
+   "name": "Andorra",
+   "v": 1.087
+  },
+  "VGB": {
+   "name": "British Virgin Islands",
+   "v": 1.048
+  },
+  "CHN": {
+   "name": "China",
+   "v": 1.013
+  },
+  "MLT": {
+   "name": "Malta",
+   "v": 1.01
+  },
+  "UKR": {
+   "name": "Ukraine",
+   "v": 0.988
+  },
+  "SGP": {
+   "name": "Singapore",
+   "v": 0.97
+  },
+  "PRI": {
+   "name": "Puerto Rico (US)",
+   "v": 0.92
+  },
+  "HKG": {
+   "name": "Hong Kong SAR, China",
+   "v": 0.841
+  },
+  "KOR": {
+   "name": "Korea, Rep.",
+   "v": 0.748
+  },
+  "MAC": {
+   "name": "Macao SAR, China",
+   "v": 0.582
+  }
+ },
+ "series": {
+  "BFA": [
+   {
+    "year": 1990,
+    "value": 7.009
+   },
+   {
+    "year": 1991,
+    "value": 6.973
+   },
+   {
+    "year": 1992,
+    "value": 6.936
+   },
+   {
+    "year": 1993,
+    "value": 6.889
+   },
+   {
+    "year": 1994,
+    "value": 6.843
+   },
+   {
+    "year": 1995,
+    "value": 6.814
+   },
+   {
+    "year": 1996,
+    "value": 6.779
+   },
+   {
+    "year": 1997,
+    "value": 6.724
+   },
+   {
+    "year": 1998,
+    "value": 6.661
+   },
+   {
+    "year": 1999,
+    "value": 6.586
+   },
+   {
+    "year": 2000,
+    "value": 6.519
+   },
+   {
+    "year": 2001,
+    "value": 6.431
+   },
+   {
+    "year": 2002,
+    "value": 6.339
+   },
+   {
+    "year": 2003,
+    "value": 6.28
+   },
+   {
+    "year": 2004,
+    "value": 6.216
+   },
+   {
+    "year": 2005,
+    "value": 6.182
+   },
+   {
+    "year": 2006,
+    "value": 6.17
+   },
+   {
+    "year": 2007,
+    "value": 6.11
+   },
+   {
+    "year": 2008,
+    "value": 6.05
+   },
+   {
+    "year": 2009,
+    "value": 5.992
+   },
+   {
+    "year": 2010,
+    "value": 5.936
+   },
+   {
+    "year": 2011,
+    "value": 5.869
+   },
+   {
+    "year": 2012,
+    "value": 5.793
+   },
+   {
+    "year": 2013,
+    "value": 5.697
+   },
+   {
+    "year": 2014,
+    "value": 5.595
+   },
+   {
+    "year": 2015,
+    "value": 5.478
+   },
+   {
+    "year": 2016,
+    "value": 5.331
+   },
+   {
+    "year": 2017,
+    "value": 5.17
+   },
+   {
+    "year": 2018,
+    "value": 4.921
+   },
+   {
+    "year": 2019,
+    "value": 4.681
+   },
+   {
+    "year": 2020,
+    "value": 4.44
+   },
+   {
+    "year": 2021,
+    "value": 4.361
+   },
+   {
+    "year": 2022,
+    "value": 4.275
+   },
+   {
+    "year": 2023,
+    "value": 4.186
+   },
+   {
+    "year": 2024,
+    "value": 4.11
+   }
+  ],
+  "WLD": [
+   {
+    "year": 1990,
+    "value": 3.307
+   },
+   {
+    "year": 1991,
+    "value": 3.126
+   },
+   {
+    "year": 1992,
+    "value": 3.039
+   },
+   {
+    "year": 1993,
+    "value": 2.971
+   },
+   {
+    "year": 1994,
+    "value": 2.919
+   },
+   {
+    "year": 1995,
+    "value": 2.866
+   },
+   {
+    "year": 1996,
+    "value": 2.819
+   },
+   {
+    "year": 1997,
+    "value": 2.779
+   },
+   {
+    "year": 1998,
+    "value": 2.747
+   },
+   {
+    "year": 1999,
+    "value": 2.721
+   },
+   {
+    "year": 2000,
+    "value": 2.73
+   },
+   {
+    "year": 2001,
+    "value": 2.688
+   },
+   {
+    "year": 2002,
+    "value": 2.66
+   },
+   {
+    "year": 2003,
+    "value": 2.638
+   },
+   {
+    "year": 2004,
+    "value": 2.628
+   },
+   {
+    "year": 2005,
+    "value": 2.611
+   },
+   {
+    "year": 2006,
+    "value": 2.606
+   },
+   {
+    "year": 2007,
+    "value": 2.602
+   },
+   {
+    "year": 2008,
+    "value": 2.603
+   },
+   {
+    "year": 2009,
+    "value": 2.593
+   },
+   {
+    "year": 2010,
+    "value": 2.568
+   },
+   {
+    "year": 2011,
+    "value": 2.548
+   },
+   {
+    "year": 2012,
+    "value": 2.564
+   },
+   {
+    "year": 2013,
+    "value": 2.525
+   },
+   {
+    "year": 2014,
+    "value": 2.517
+   },
+   {
+    "year": 2015,
+    "value": 2.49
+   },
+   {
+    "year": 2016,
+    "value": 2.491
+   },
+   {
+    "year": 2017,
+    "value": 2.46
+   },
+   {
+    "year": 2018,
+    "value": 2.392
+   },
+   {
+    "year": 2019,
+    "value": 2.353
+   },
+   {
+    "year": 2020,
+    "value": 2.276
+   },
+   {
+    "year": 2021,
+    "value": 2.246
+   },
+   {
+    "year": 2022,
+    "value": 2.215
+   },
+   {
+    "year": 2023,
+    "value": 2.196
+   },
+   {
+    "year": 2024,
+    "value": 2.188
+   }
+  ],
+  "SSF": [
+   {
+    "year": 1990,
+    "value": 6.301
+   },
+   {
+    "year": 1991,
+    "value": 6.243
+   },
+   {
+    "year": 1992,
+    "value": 6.182
+   },
+   {
+    "year": 1993,
+    "value": 6.125
+   },
+   {
+    "year": 1994,
+    "value": 6.065
+   },
+   {
+    "year": 1995,
+    "value": 6.005
+   },
+   {
+    "year": 1996,
+    "value": 5.936
+   },
+   {
+    "year": 1997,
+    "value": 5.866
+   },
+   {
+    "year": 1998,
+    "value": 5.815
+   },
+   {
+    "year": 1999,
+    "value": 5.777
+   },
+   {
+    "year": 2000,
+    "value": 5.738
+   },
+   {
+    "year": 2001,
+    "value": 5.696
+   },
+   {
+    "year": 2002,
+    "value": 5.652
+   },
+   {
+    "year": 2003,
+    "value": 5.613
+   },
+   {
+    "year": 2004,
+    "value": 5.587
+   },
+   {
+    "year": 2005,
+    "value": 5.559
+   },
+   {
+    "year": 2006,
+    "value": 5.522
+   },
+   {
+    "year": 2007,
+    "value": 5.476
+   },
+   {
+    "year": 2008,
+    "value": 5.446
+   },
+   {
+    "year": 2009,
+    "value": 5.386
+   },
+   {
+    "year": 2010,
+    "value": 5.325
+   },
+   {
+    "year": 2011,
+    "value": 5.255
+   },
+   {
+    "year": 2012,
+    "value": 5.178
+   },
+   {
+    "year": 2013,
+    "value": 5.097
+   },
+   {
+    "year": 2014,
+    "value": 5.024
+   },
+   {
+    "year": 2015,
+    "value": 4.943
+   },
+   {
+    "year": 2016,
+    "value": 4.86
+   },
+   {
+    "year": 2017,
+    "value": 4.78
+   },
+   {
+    "year": 2018,
+    "value": 4.697
+   },
+   {
+    "year": 2019,
+    "value": 4.613
+   },
+   {
+    "year": 2020,
+    "value": 4.53
+   },
+   {
+    "year": 2021,
+    "value": 4.464
+   },
+   {
+    "year": 2022,
+    "value": 4.397
+   },
+   {
+    "year": 2023,
+    "value": 4.333
+   },
+   {
+    "year": 2024,
+    "value": 4.264
+   }
+  ]
+ }
+}

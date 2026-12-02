@@ -1,0 +1,70 @@
+{
+  "source": "paper Table 1 (baseline, focal wives)",
+  "age": 28,
+  "no_school": 0.83,
+  "polygamous": 0.45,
+  "electricity": 0.01,
+  "pregnancies_before": 3.5,
+  "desired_children": 6,
+  "want_another": 0.92,
+  "using_modern": 0.31,
+  "unmet_need": 0.38,
+  "cannot_afford": 0.41,
+  "women": 14500,
+  "villages": 499,
+  "health_centres": 100,
+  "phone_share": 0.34,
+  "attrition_phone": 0.18,
+  "attrition_inperson": 0.1,
+  "balance": [
+    {
+      "label": "Age",
+      "c": 28.359,
+      "t": 28.372,
+      "p": 0.59,
+      "unit": "years"
+    },
+    {
+      "label": "Pregnancies before baseline",
+      "c": 3.493,
+      "t": 3.525,
+      "p": 0.76,
+      "unit": "n"
+    },
+    {
+      "label": "Children wanted in total",
+      "c": 5.4,
+      "t": 5.479,
+      "p": 0.31,
+      "unit": "n"
+    },
+    {
+      "label": "Wants another child",
+      "c": 0.924,
+      "t": 0.921,
+      "p": 0.72,
+      "unit": "share"
+    },
+    {
+      "label": "Uses modern contraception",
+      "c": 0.332,
+      "t": 0.312,
+      "p": 0.34,
+      "unit": "share"
+    },
+    {
+      "label": "Has an unmet need",
+      "c": 0.378,
+      "t": 0.391,
+      "p": 0.6,
+      "unit": "share"
+    },
+    {
+      "label": "Says she couldn't afford it",
+      "c": 0.386,
+      "t": 0.436,
+      "p": 0.03,
+      "unit": "share"
+    }
+  ]
+}
