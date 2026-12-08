@@ -10,7 +10,7 @@ Dupas, P., Jayachandran, S., Lleras-Muney, A. & Rossi, P. (2025). "The Negligibl
 
 ## Website (PS4)
 
-**Interactive website:** https://helenaoregan.github.io/burkina-faso-replication/ (served from `docs/`; see `docs/README.md`).
+**Interactive website:** https://helenaoregan.github.io/burkina-faso-replication/PS4_website_files/docs/ (served from `docs/`; see `docs/README.md`).
 
 ## How to run
 
